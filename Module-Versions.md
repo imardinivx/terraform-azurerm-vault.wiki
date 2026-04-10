@@ -30,6 +30,7 @@ module "vault" {
 
 | Version | Release Date | Notes |
 |---------|--------------|-------|
+| `v1.0.0` | 2026-04-10 | [Release notes](https://github.com/imardinivx/terraform-azurerm-vault/releases/tag/v1.0.0) |
 | `v0.3.1` | 2026-04-10 | [Release notes](https://github.com/imardinivx/terraform-azurerm-vault/releases/tag/v0.3.1) |
 | `v0.3.0` | 2026-04-10 | [Release notes](https://github.com/imardinivx/terraform-azurerm-vault/releases/tag/v0.3.0) |
 | `v0.2.0` | 2026-04-10 | [Release notes](https://github.com/imardinivx/terraform-azurerm-vault/releases/tag/v0.2.0) |
