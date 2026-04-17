@@ -6,7 +6,7 @@
 data "azurerm_client_config" "current" {}
 
 module "vault" {
-  source = "github.com/imardinivx/terraform-azurerm-vault?ref=v1.2.0"
+  source = "github.com/imardinivx/terraform-azurerm-vault?ref=v1.2.1"
 
   location = "<location>"
   name = "<name>"
@@ -23,7 +23,7 @@ module "vault" {
 
 ```hcl
 module "vault" {
-  source = "github.com/imardinivx/terraform-azurerm-vault?ref=v1.2.0"
+  source = "github.com/imardinivx/terraform-azurerm-vault?ref=v1.2.1"
 
   location = "<location>"
   name = "<name>"
@@ -44,7 +44,7 @@ module "vault" {
 
 ```hcl
 module "vault" {
-  source = "github.com/imardinivx/terraform-azurerm-vault?ref=v1.2.0"
+  source = "github.com/imardinivx/terraform-azurerm-vault?ref=v1.2.1"
 
   location = "<location>"
   name = "<name>"

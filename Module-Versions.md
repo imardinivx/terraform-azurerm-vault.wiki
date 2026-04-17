@@ -4,7 +4,7 @@
 
 ```hcl
 module "vault" {
-  source = "github.com/imardinivx/terraform-azurerm-vault?ref=v1.2.0"
+  source = "github.com/imardinivx/terraform-azurerm-vault?ref=v1.2.1"
 
   location = "<location>"
   name = "<name>"
@@ -17,6 +17,7 @@ module "vault" {
 
 | Version | Release Date | Notes |
 |---------|--------------|-------|
+| `v1.2.1` | 2026-04-17 | [Release notes](https://github.com/imardinivx/terraform-azurerm-vault/releases/tag/v1.2.1) |
 | `v1.2.0` | 2026-04-17 | [Release notes](https://github.com/imardinivx/terraform-azurerm-vault/releases/tag/v1.2.0) |
 | `v1.1.0` | 2026-04-10 | [Release notes](https://github.com/imardinivx/terraform-azurerm-vault/releases/tag/v1.1.0) |
 | `v1.0.0` | 2026-04-10 | [Release notes](https://github.com/imardinivx/terraform-azurerm-vault/releases/tag/v1.0.0) |
